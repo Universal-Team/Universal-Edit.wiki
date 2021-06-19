@@ -41,7 +41,7 @@ All keyboards must contain an info block with these values.
 ```
 All keyboards must have at least the `!main` mode, any amount of additional modes can be created for Shift, Caps Lock, Deadkeys, etc. Modes starting with `!` are reserved, currently `!main` is the initial mode and `!return` can be used to return to the previous mode.
 
-Modes that have `"return"` enabled will return to the previous mode that doesn't have `"return"` enabled on any key press.
+Modes that have `"return"` enabled will return to the previous mode that doesn't have `"return"` enabled on any key press that doesn't have an `"action"`, `"mode"`, or `"value"` (which exact things trigger it subject to change, action and mode are the main ones that won't so that you can chain return modes).
 
 ### Keys
 ```
